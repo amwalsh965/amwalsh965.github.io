@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Adam Walsh – Resume</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  :root{
+    --text:#111;
+    --muted:#555;
+    --accent:#0b5fff;
+    --rule:#e5e7eb;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    font: 14.5px/1.45 "Inter", system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji", "Segoe UI Symbol", sans-serif;
+    color:var(--text);
+    background:#fff;
+  }
+  .page{
+    max-width: 800px;
+    margin: 28px auto 56px;
+    padding: 28px 36px;
+  }
+  header{
+    text-align:center;
+    margin-bottom: 14px;
+  }
+  h1{
+    font-size: 28px;
+    letter-spacing:.3px;
+    margin: 0 0 6px 0;
+    font-weight: 750;
+  }
+  .contact{
+    font-size: 13.5px;
+    color:var(--muted);
+    display:flex; gap:12px; flex-wrap:wrap; justify-content:center;
+  }
+  .contact a{color:var(--muted); text-decoration:none; border-bottom:1px dotted transparent}
+  .contact a:hover{color:var(--accent); border-bottom-color:var(--accent)}
+  hr{
+    border:0; border-top: 2px solid var(--rule); margin: 14px 0 18px;
+  }
+  h2{
+    font-size: 14.5px;
+    text-transform: uppercase;
+    letter-spacing: .12em;
+    margin: 18px 0 6px;
+    padding-top: 4px;
+    border-top: 0 solid transparent;
+  }
+  .tagline{
+    font-weight: 700; color:#222; margin-bottom:6px;
+  }
+  .blurb{color:#222; margin:0 0 10px}
+  .grid{
+    display:grid; 
+    grid-template-columns: 1fr;
+    gap:10px 20px;
+  }
+  .item h3{
+    margin: 0 0 2px; font-size: 14.5px;
+  }
+  .sub{
+    color:var(--muted); font-size: 13.5px; margin-bottom: 6px;
+  }
+  ul{
+    margin: 6px 0 10px 18px;
+  }
+  li{margin: 4px 0}
+  .skills{
+    columns: 2; column-gap: 24px;
+  }
+  .skills p{break-inside: avoid; margin: 6px 0}
+  .skill-head{font-weight:700}
+  .pill{
+    display:inline-block; padding:.1rem .45rem; border:1px solid var(--rule); border-radius:999px; margin:2px 4px 0 0; font-size: 12.5px; color:#333
+  }
+  /* Print tweaks */
+  @media print{
+    body{background:#fff}
+    .page{box-shadow:none; margin:0; padding:0}
+    a{color:inherit; text-decoration:none}
+  }
+</style>
+</head>
+<body data-gr-c-s-loaded="true" style="">
+  <div id="wrapper">
+        <div id="header">
+          <a href="index.html" class="button">Adam Walsh</a>
+          <a href="courseProject.html" class="button">Course Projects</a>
+          <a href="hobbies.html" class="button">Hobbies</a>
+        </div>
+
+  <main class="page" role="main" aria-label="Resume: Adam Walsh">
+    <header>
+      <h1>Adam Walsh</h1>
+      <div class="contact">
+        <a href="mailto:jwilson@oakland.edu">adamwalsh@oakland.edu</a>
+        <span>•</span>
+        <a href="https://github.com/amwalsh965" target="_blank" rel="noreferrer">github.com/amwalsh965</a>
+      </div>
+    </header>
+
+    <hr />
+
+    <!-- Career Focus -->
+    <section aria-labelledby="career-focus">
+      <h2 id="career-focus">Career Focus: Web Development / Mobile Application Developer</h2>
+      <p class="blurb">
+        Aspiring Web Developer / Mobile Application Developer with strong skills in Javascript, Python, and Flutter/Android development.
+        Motivated junior Computer Science student passionate about problem solving, teamwork, and building creative solutions.
+        Seeking a Summer 2026 Web Development Internship where I can apply my programming knowledge, teamwork skills, and creativity
+        to contribute to real-world technology projects.
+      </p>
+    </section>
+                
+            <!-- Relevant Experience -->
+            <section aria-labelledby="relevant-exp">
+              <h2 id="relevant-exp">Relevant Experience</h2>
+
+              <div class="item">
+                <h3>Web Development Intern | Energy Reduction Coalition, Troy, MI</h3>
+                <div class="sub">May 2023 – September 2025</div>
+                <ul>
+                  <li>Created a internal website for project planning, financial auditing, and continuous maintnance</li>
+                  <li>Used Django and React with cython for faster calculations</li>
+                  <li>Integrated with MySQL database for data collection</li>
+                </ul>
+              </div>
+
+            </section>
+
+            <!-- Technical Skills -->
+            <section aria-labelledby="skills">
+              <h2 id="skills">Technical Skills</h2>
+              <div class="skills">
+                <p><span class="skill-head">Programming Languages:</span>
+                  <span class="pill">Java</span><span class="pill">Python</span><span class="pill">C#</span>
+                  <span class="pill">JavaScript</span><span class="pill">SQL</span><span class="pill">HTML/CSS</span>
+                  <span class="pill">Dart</span><span class="pill">PHP</span>
+                </p>
+                <p><span class="skill-head">Frameworks:</span>
+                  <span class="pill">Node.js</span><span class="pill">Django</span><span class="pill">React</span>
+                </p>
+                <p><span class="skill-head">Design Skills:</span>
+                  <span class="pill">Responsive Design</span><span class="pill">UX Wireframing</span>
+                </p>
+                <p><span class="skill-head">Software &amp; Tools:</span>
+                  <span class="pill">Android Studio</span><span class="pill">Git/GitHub</span><span class="pill">Eclipse</span>
+                  <span class="pill">VS Code</span><span class="pill">MySQL</span><span class="pill">Figma</span>
+                </p>
+                <p><span class="skill-head">Operating Systems:</span>
+                  <span class="pill">Windows</span><span class="pill">Linux</span>
+                </p>
+              </div>
+            </section>
+
+            <!-- Activities & Achievements -->
+            <section aria-labelledby="activities">
+              <h2 id="activities">Activities &amp; Achievements</h2>
+              <ul>
+                <li>Dean’s List, 4 consecutive semesters.</li>
+              </ul>
+            </section>
+  </div>
+  </main>
+</div>
+</body>
+</html>
+
+
+
+
+
+
